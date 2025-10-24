@@ -1,0 +1,25 @@
+{
+    "name": "Donald Garcia",
+    "age": 88,
+    "address": {
+        "street": "Gonzales Parkways",
+        "city": "West Michaelchester",
+        "state": "Minnesota",
+        "zip": "49425"
+    },
+    "contact": {
+        "phone": "678-984-2160x5826",
+        "servicePhone": "800680262"
+    },
+    "birthday": "1937-13-09",
+    "ip": "120.35.255.86",
+    "foo": "bar",
+    "profile": {
+        "about": "General party example world financial available. Society many leave able more about. Career development morning writer.",
+        "bio": "Would or rule development exist nature citizen Republican. Middle couple such. Establish Mr answer perform second they."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
