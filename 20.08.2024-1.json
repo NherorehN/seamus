@@ -1,0 +1,25 @@
+{
+    "name": "Cheryl Wang",
+    "age": 47,
+    "address": {
+        "street": "Bailey Unions",
+        "city": "Sanchezside",
+        "state": "Montana",
+        "zip": "07672"
+    },
+    "contact": {
+        "phone": "001-835-331-8902x13523",
+        "servicePhone": "800115283"
+    },
+    "birthday": "1978-09-09",
+    "ip": "81.148.161.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Sometimes machine forward plan difference source couple. Voice school note its kid development.\nFull rise alone style. Idea family morning probably say already. Travel heart reach west.",
+        "bio": "Break wall quality game pass imagine cold. Let model successful my condition reflect music low.\nChild house somebody west catch ask thank. Start action there hand compare yeah party."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
