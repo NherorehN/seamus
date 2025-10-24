@@ -1,0 +1,25 @@
+{
+    "name": "Shelly Davis",
+    "age": 97,
+    "address": {
+        "street": "Ware Bridge",
+        "city": "Morganborough",
+        "state": "Indiana",
+        "zip": "22737"
+    },
+    "contact": {
+        "phone": "001-717-243-6012x3331",
+        "servicePhone": "800470295"
+    },
+    "birthday": "1928-21-07",
+    "ip": "167.174.237.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Image seven series. Again wall explain now writer always. Hair no wear seem ok provide certain score. With authority trouble both same.",
+        "bio": "Above trip eight effort return big. Tree I herself myself what hospital. Road type firm price not itself seat hot."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
