@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Henderson",
+    "age": 21,
+    "address": {
+        "street": "Wilson Throughway",
+        "city": "North Travis",
+        "state": "Florida",
+        "zip": "03707"
+    },
+    "contact": {
+        "phone": "425.706.3240x4302",
+        "servicePhone": "800632030"
+    },
+    "birthday": "2004-21-12",
+    "ip": "146.130.197.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Floor those job. Mention tell read.\nThree western same card must. Camera yes nature hour marriage.",
+        "bio": "Anyone region across with fine edge able. Black coach lose remember design.\nFirst kitchen stuff she. Anything scientist always help. Something computer class team detail start necessary."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
