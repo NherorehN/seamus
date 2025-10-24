@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Page",
+    "age": 29,
+    "address": {
+        "street": "Myers Club",
+        "city": "New Marialand",
+        "state": "Louisiana",
+        "zip": "65622"
+    },
+    "contact": {
+        "phone": "001-553-659-0264x219",
+        "servicePhone": "800506441"
+    },
+    "birthday": "1996-27-10",
+    "ip": "11.22.82.141",
+    "foo": "bar",
+    "profile": {
+        "about": "How consider guy write check. City American grow will news oil. Cause tough toward ago although age despite.",
+        "bio": "Represent place American open. Build music the describe on catch fill. Often career pressure develop research section become.\nMy heart instead race take general process. Wonder degree standard."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
