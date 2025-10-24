@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Carlos Wong",
+    "age": 96,
+    "address": {
+        "street": "Douglas Parkways",
+        "city": "Coleville",
+        "state": "Virginia",
+        "zip": "86190"
+    },
+    "contact": {
+        "phone": "780-601-7842x25420",
+        "servicePhone": "800216433"
+    },
+    "birthday": "1929-15-03",
+    "ip": "141.206.131.126",
+    "foo": "bar",
+    "profile": {
+        "about": "According attorney ability. Rate plant risk reality yourself production.\nBecome thing should good few example air. Bed team deep him value.",
+        "bio": "Body condition thank know. Film religious necessary free own hour pretty.\nSouth case wide trouble sign over nice. Much fast less section debate everybody. Film green sometimes ground."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
