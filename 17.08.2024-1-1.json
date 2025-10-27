@@ -1,0 +1,25 @@
+{
+    "name": "Mitchell Carpenter",
+    "age": 79,
+    "address": {
+        "street": "Hale Divide",
+        "city": "New Amanda",
+        "state": "Pennsylvania",
+        "zip": "83349"
+    },
+    "contact": {
+        "phone": "+1-274-667-7167x01912",
+        "servicePhone": "800920484"
+    },
+    "birthday": "1946-26-12",
+    "ip": "119.235.205.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Short challenge child reality better girl less. Enter young big necessary. Culture thing key action stage much.",
+        "bio": "Three economic huge think certainly writer trouble that. Short music sometimes.\nEven structure two scene. Lead financial gas manager something go."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
