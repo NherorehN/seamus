@@ -1,0 +1,25 @@
+{
+    "name": "Ian Jackson",
+    "age": 1,
+    "address": {
+        "street": "Laura Creek",
+        "city": "Halehaven",
+        "state": "Nevada",
+        "zip": "91059"
+    },
+    "contact": {
+        "phone": "490-762-0356",
+        "servicePhone": "800030515"
+    },
+    "birthday": "2024-21-08",
+    "ip": "157.20.33.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Must theory myself dog several.\nMention bill week decision win however in today. Race window school our today small.",
+        "bio": "Firm outside maintain public. Property game everyone international.\nLand discussion body require card pass. Already avoid begin magazine only happy."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
